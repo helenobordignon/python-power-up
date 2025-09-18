@@ -1,0 +1,53 @@
+ANOTAÇÕES DAS AUTAS
+
+# Python é uma das linguagens mais utilizadas no mundo.
+
+--> PERGUNTAS QUE GERALMENTE SÃO FEITAS:
+Qual é o primeiro passo? O que preciso fazer por primeiro? Como iniciar?
+
+Resposta:
+Escreva o passo a passo necessário para realizar a tarefa (Isso nada mais é que a Lógica de Programação)
+
+### Passo a passo do projeto ###
+
+# Passo 1: Entrar no sistema da empresa
+    # abrir o navegador (chrome)
+    # entrar no link 
+# Passo 2: Fazer login
+    # selecionar o campo de email
+    # escrever o seu email
+# Passo 3: Importar a base de produtos pra cadastrar
+# Passo 4: Cadastrar um produto
+    # clicar no campo de código
+    # pegar da tabela o valor do campo que a gente quer preencher
+    # preencher o campo
+    # passar para o proximo campo
+    # preencher o campo
+    # cadastra o produto (botao enviar)
+    # dar scroll de tudo pra cima
+# Passo 5: Repetir o processo de cadastro até o fim
+
+Agora vamos transformar esse passo a passo em código.
+
+--> INSTALAR O PYTHON E BIBLIOTECAS NECESSÁRIAS
+
+Biblioteca pyautogui --> que simula interações como cliqui de mouse, teclar, escrever...
+
+A biblioteca pyautogui serve para automatizar o controle do mouse e do teclado no seu computador. 
+Com ela, você pode simular cliques, digitação, pressionar teclas, mover o mouse, tirar screenshots e muito mais. 
+É muito usada para automação de tarefas repetitivas em interfaces gráficas (GUI), como preencher formulários, 
+clicar em botões, ou navegar em sistemas que não possuem API.
+
+para instalar:
+    pip install pyautogui
+
+A biblioteca pandas é usada para análise e manipulação de dados em Python. 
+Ela permite ler, escrever, filtrar, agrupar e transformar dados de forma eficiente, 
+principalmente em tabelas (DataFrames), como planilhas do Excel ou arquivos CSV.
+É muito utilizada para:
+Ler e salvar arquivos de dados (CSV, Excel, SQL, etc.)
+Organizar, filtrar e transformar grandes volumes de dados
+Realizar análises estatísticas e sumarizações
+
+Para instalar:
+    pip install pandas
